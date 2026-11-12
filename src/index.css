@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+html { color-scheme: dark; }
+body { font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; }
